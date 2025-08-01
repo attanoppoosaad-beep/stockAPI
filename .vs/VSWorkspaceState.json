@@ -1,0 +1,10 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\stockApi",
+    "\\stockApi\\Controllers",
+    "\\stockApi\\Repositories"
+  ],
+  "SelectedNode": "\\stockApi\\Controllers\\ProductsController.cs",
+  "PreviewInSolutionExplorer": false
+}
